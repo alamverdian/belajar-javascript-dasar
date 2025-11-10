@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Kalkulator Sederhana</title>
+</head>
+<body>
+  <h2>Kalkulator</h2>
+  <input id="angka1" type="number" placeholder="Angka 1">
+  <input id="angka2" type="number" placeholder="Angka 2">
+  <button onclick="tambah()">Tambah</button>
+  <p>Hasil: <span id="hasil">0</span></p>
+
+  <script>
+    function tambah() {
+      let a = parseFloat(document.getElementById("angka1").value);
+      let b = parseFloat(document.getElementById("angka2").value);
+      document.getElementById("hasil").innerText = a + b;
+    }
+  </script>
+</body>
+</html>

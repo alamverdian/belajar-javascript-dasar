@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Latihan DOM</title>
+</head>
+<body>
+  <h2>Daftar Kegiatan</h2>
+  <ul id="listKegiatan">
+    <li>Belajar JavaScript</li>
+  </ul>
+  <input type="text" id="inputKegiatan" placeholder="Tambah kegiatan">
+  <button id="btnTambah">Tambah</button>
+  <button id="btnHapus">Hapus Terakhir</button>
+
+  <script>
+    const list = document.getElementById("listKegiatan");
+    const input = document.getElementById("inputKegiatan");
+    const btnTambah = document.getElementById("btnTambah");
+    const btnHapus = document.getElementById("btnHapus");
+
+    btnTambah.addEventListener("click", function() {
+      const itemBaru = document.createElement("li");
+      itemBaru.innerText = input.value;
+      list.appendChild(itemBaru);
+      input.value = "";
+    });
+
+    btnHapus.addEventListener("click", function() {
+      list.lastElementChild?.remove();
+    });
+  </script>
+</body>
+</html>

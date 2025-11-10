@@ -1,0 +1,88 @@
+/* === Style Umum === */
+body {
+  background-color: #eef3f9;
+  font-family: 'Segoe UI', sans-serif;
+  color: #333;
+}
+
+.container {
+  width: 60%;
+  margin: 40px auto;
+  background-color: #fff;
+  padding: 30px;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* === Judul === */
+#judul {
+  text-align: center;
+  color: #007bff;
+  margin-bottom: 20px;
+}
+
+/* === Foto === */
+.foto img {
+  display: block;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  border: 3px solid #007bff;
+}
+
+/* === Tabel Biodata === */
+.biodata table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+.biodata th, .biodata td {
+  border: 1px solid #ccc;
+  padding: 10px;
+}
+.biodata th {
+  background-color: #007bff;
+  color: white;
+}
+
+/* === Daftar Hobi === */
+.hobi {
+  background-color: #f5f9ff;
+  padding: 15px;
+  border: 1px solid #bcd;
+  border-radius: 8px;
+}
+.hobi ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+body{
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f7f9fc;
+}
+
+.container-profil {
+  display: flex;
+  justify-content: center;   /* posisi horizontal */
+  align-items: flex-start;   /* posisi vertikal */
+  gap: 20px;                 /* jarak antar kartu */
+  flex-wrap: wrap;           /* biar turun ke bawah kalau sempit */
+  margin: 40px;
+}
+
+.card {
+  background-color: white;
+  width: 220px;
+  text-align: center;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.card img {
+  width: 100px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}

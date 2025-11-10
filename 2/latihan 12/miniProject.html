@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Tombol Ganti Warna</title>
+</head>
+<body>
+  <h2 id="judul">Warna Sekarang: Putih</h2>
+  <button id="gantiWarna">Ganti Warna</button>
+
+  <script>
+    const judul = document.getElementById("judul");
+    const tombol = document.getElementById("gantiWarna");
+
+    tombol.addEventListener("click", function() {
+      const warna = ["red", "green", "blue", "yellow", "purple"];
+      const random = Math.floor(Math.random() * warna.length);
+      document.body.style.backgroundColor = warna[random];
+      judul.innerText = `Warna Sekarang: ${warna[random]}`;
+    });
+  </script>
+</body>
+</html>

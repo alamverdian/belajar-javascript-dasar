@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pengenalan JavaScript</title>
+</head>
+<body>
+  <h1>Mini challenge</h1>
+  <div id="hasil"></div>
+
+  <script>
+
+    // 2. Minta nama pengguna
+	let nama = prompt("Siapa Namamu?");
+	let umur = prompt("Berapa umurmu?");
+	let hobi = prompt("Apa Hobimu?");
+	alert("Halo  " + nama + "\n"+"Kamu Berumur "+ umur +" tahun dan suka "+ hobi +".");
+	
+	if (umur<18){
+	alert("Kamu masih muda banget!");
+	}
+	
+	let teks = `
+      <h2>Halo ${nama}!</h2>
+      <p>Kamu berumur ${umur} tahun dan suka ${hobi}.</p>
+    `;
+    document.getElementById("hasil").innerHTML = teks;
+
+  </script>
+</body>
+</html>
